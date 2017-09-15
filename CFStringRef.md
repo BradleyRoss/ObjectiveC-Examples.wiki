@@ -1,0 +1,3 @@
+[CFString](https://developer.apple.com/documentation/corefoundation/cfstring?language=objc) is an Objective-C string object.  See also [Accessing the Contents of String Objects](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFStrings/Articles/AccessingContents.html) and [Creating and Copying Strings](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFStrings/Articles/CreatingAndCopying.html).
+
+CFStringRef is defined in CoreFoundation/CFBase.h  as `typedef CFStringRef	(*CFAllocatorCopyDescriptionCallBack)(const void *info);.` This type is a pointer to a CFString object but it can be used in C and C++ language statements.
