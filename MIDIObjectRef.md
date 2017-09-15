@@ -4,20 +4,20 @@ Each of these MIDI objects is also identified by a MIDIUniqueID value (typedef S
 
 The values of properties of these objects can by changed by a series of setter and getter methods.
 
-* extern OSStatus MIDIObjectGetIntegerProperty(MIDIObjectRef obj, CFStringRef, propertyID, SInt32 * outValue)
+* extern OSStatus MIDIObjectGetIntegerProperty(MIDIObjectRef obj, CFStringRef propertyID, SInt32 * outValue)
 
-* extern OSStatus MIDIObjectSetIntegerProperty(MIDIObjectRef obj, CFStringRef, propertyID, SInt32  value)
+* extern OSStatus MIDIObjectSetIntegerProperty(MIDIObjectRef obj, CFStringRef propertyID, SInt32  value)
 
-* extern OSStatus MIDIObjectGetStringProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFStringRef * outValue)
+* extern OSStatus MIDIObjectGetStringProperty(MIDIObjectRef obj, CFStringRef propertyID, CFStringRef * outValue)
 
-* extern OSStatus MIDIObjectSetStringProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFStringRef  value)
+* extern OSStatus MIDIObjectSetStringProperty(MIDIObjectRef obj, CFStringRef propertyID, CFStringRef  value)
 
-* extern OSStatus MIDIObjectGetDataProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFDataRef * outValue)
+* extern OSStatus MIDIObjectGetDataProperty(MIDIObjectRef obj, CFStringRef propertyID, CFDataRef * outValue)
 
-* extern OSStatus MIDIObjectSetDataProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFDataRef  value)
+* extern OSStatus MIDIObjectSetDataProperty(MIDIObjectRef obj, CFStringRef propertyID, CFDataRef  value)
 
-* extern OSStatus MIDIObjectGetDictionaryProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFDictionaryRef * outValue)
+* extern OSStatus MIDIObjectGetDictionaryProperty(MIDIObjectRef obj, CFStringRef propertyID, CFDictionaryRef * outValue)
 
-* extern OSStatus MIDIObjectSetDictionaryProperty(MIDIObjectRef obj, CFStringRef, propertyID, CFDictionaryRef  value)
+* extern OSStatus MIDIObjectSetDictionaryProperty(MIDIObjectRef obj, CFStringRef propertyID, CFDictionaryRef  value)
 
-In each of the functions, the OSStatus return value is an error code, where a value of zero indicates "no error".
+In each of the functions, the OSStatus return value is an error code, where a value of zero indicates "no error".  The values that can be used for propertyID are [global constants in MIDI Services ](https://developer.apple.com/documentation/coremidi/midi_services/global_constants?language=objc).
