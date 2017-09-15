@@ -1,0 +1,1 @@
+CoreMidi is the Apple framework for working with MIDI (Musical Instrument Data Interface).  The Apple documentation is located at [https://developer.apple.com/documentation/coremidi](https://developer.apple.com/documentation/coremidi).
