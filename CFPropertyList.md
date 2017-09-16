@@ -1,0 +1,1 @@
+[CFPropertyList](https://developer.apple.com/documentation/corefoundation/cfpropertylist?language=objc) is a structure that contains a list of properties for an object.  [Information on using property lists can be found here.](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFPropertyLists/CFPropertyLists.html#//apple_ref/doc/uid/10000130i)
