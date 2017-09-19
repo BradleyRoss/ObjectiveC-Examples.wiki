@@ -1,0 +1,6 @@
+The [CoreFoundation](https://developer.apple.com/documentation/corefoundation) framework is used to provide many of the basic programming features for Mac OS X and iOS.
+
+* CFArray  [(Apple Ref)](https://developer.apple.com/documentation/corefoundation/cfarray?language=objc) This class represents an ordered list of objects, where the objects can belong to different classes.  The equivalent class in Java is java.util.ArrayList.
+* CFDictionary  [(Apple Ref)](https://developer.apple.com/documentation/corefoundation/cfdictionary?language=objc)  This class represents a set of key/value pairs where the keys CFString objects and the values can be objects of any type.  The equivalent Java class is java.util.Map.
+* CFString  [(Apple Ref)](https://developer.apple.com/documentation/corefoundation/cfstring?language=objc)  This is the core foundation String class.  It is equivalent to the Java class java.lang.String.
+* CFType  [(Apple Ref)](https://developer.apple.com/documentation/corefoundation/cftype?language=objc)  This is the root class for all CoreFoundation objects.  The equivalent class in Java is java.lang.Class.
