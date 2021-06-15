@@ -1,1 +1,3 @@
 CoreMidi is the Apple framework for working with MIDI (Musical Instrument Data Interface).  The Apple documentation is located at [https://developer.apple.com/documentation/coremidi](https://developer.apple.com/documentation/coremidi).
+
+The project BRossTools in this repository contains a number of examples of code using MIDI.  The code is contained in the BRossTools directory on [GitHub](https://www.github.com/bradleyross/ObjectiveC-Examples) and the [GitHub documentation for BRossTools is located here](https://bradleyross.github.io/ObjectiveC-Examples/Documentation/BRossTools). 
